@@ -1,0 +1,385 @@
+html, body {
+    height: 100%;
+    
+}
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    
+}
+
+
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0px;
+    line-height: 2.3;
+    background-color: #fdfdfdfb;
+}
+
+h1 {
+    color: #333;
+    border-bottom: 2px solid #007acc;
+    padding-bottom: 10px;
+    
+
+}
+
+nav a:hover {
+    color: #0926c9;
+ transform: scale(1.05);
+ display: inline-block;
+ transition: 0.6s ease;
+}
+
+header {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+        background: #ffffff;
+        padding: 20px 0px;
+        box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
+        
+}
+    header img {
+        width: 190px;
+        position:absolute; 
+        left: 20px;
+        top: 50%;
+        transform: translateY(-50%);
+        
+    }
+    
+    nav {
+        
+        display: flex;
+        gap: 30px;
+
+    }
+
+    nav a {
+        color: rgb(39, 115, 255);
+        text-decoration: none;
+        margin:0 30px;
+        font-weight: bold;
+        }
+
+
+        main {
+                flex: 1;
+                text-align: center; 
+                padding: 10px;
+        }
+
+       main img {
+            max-width: 85%;
+            width: 80%;
+            margin: 20px 0;   
+             transition: 0.6s ease-in-out;
+        }
+       
+        main img:hover {
+            transform: scale(1.02);
+           
+            
+        }
+
+        .topo-lancamento {
+            text-align: center;
+            margin: 10px;
+        }
+
+        
+        .topo-lancamento iframe{
+            width: 100%;
+            max-width: 10000px;
+            height: 300px;
+            display: block;
+            margin: 0 auto;
+        }
+
+        .descricao-video {
+    max-width: 800px;
+    margin: 3% auto 2% auto;
+    text-align: center;
+    font-size: 14px;
+    color: #242425;
+}
+
+        .comparacao {
+            display: flex;
+            justify-content: center;
+            gap: 60px;
+           
+        }
+        
+        .carro {
+            width: 350px;
+        }
+        .carro img {
+            width:  100%;
+
+        }
+        .carro p {
+            margin: 5px 0;
+         }
+
+         .btn-comparar {
+            display: block;
+            margin: 30px auto;
+            padding: 15px 40px;
+            background: #2d5cff;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-weight: bold;
+            cursor: pointer;
+            
+            }
+
+            .btn-comparar:hover {
+                background: #1a3fcc;
+                display: scale(1.02);
+                transition: 0.2s ease-in-out;
+            }
+
+            footer {
+                background: #1f3c88;;
+                padding: 15px 40px;
+                display: flex;
+                align-items: center;
+            } 
+
+            .redes {
+                display: flex;
+                align-items: center;
+            }
+
+            .Copyright {
+        color: white;
+        font-size: small;
+        opacity: 0.8;
+        font-weight: thin;
+       position: absolute;
+       left: 50%;
+       transform: translateX(-50%);
+    }
+
+            .redes a {
+                margin-right: 10px;
+
+            }
+
+            .redes img {
+                width: 25px;
+            }
+
+            
+            .logo-footer {
+                width: 80px;
+                height: auto;
+                margin-left: auto;
+            }
+            
+            .linha-info {
+                display: flex;
+                align-items: center;
+                
+                width: 100%;
+            }
+            
+            .texto {
+                display: flex;
+                align-items: center;
+                gap: 5px;
+                white-space: nowrap;
+                margin-left: 8px;
+            }
+
+            .nome-carro {
+                font-weight: 500;
+                white-space: nowrap;
+            }
+
+            .preco {
+                font-weight: bold;
+                color: #354fc5;
+            }
+
+            .linha-info input {
+                transform: scale(1.4);
+                
+
+            }
+
+            .info-icon {
+                width: 25px;
+                height: 25px;
+                object-fit: contain;
+                cursor: pointer;
+               
+            }
+
+            .texto-redes {
+                color: white;
+                font-weight: bold;
+                margin-right: 15px;
+              position: relative;
+              top: -5px;
+            }
+
+            .form-contato {
+    max-width: 400px;
+    margin: 30px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form-contato input,
+.form-contato textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.form-contato button {
+    padding: 12px;
+    background: #2d5cff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+
+}
+
+.form-contato button:hover {
+    background: #1a3fcc;
+     transition: scale(1.02);
+    transition: ease-in-out 0.2s;
+   
+}
+
+
+.container-contato {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 0;
+}
+
+.imagem-contato img {
+    width: 350px;
+}
+
+.form-contato {
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+main {
+    flex: 1;
+    }
+
+    footer {
+        position: relative;
+        z-index: 10;
+    }
+
+    main {
+        position: relative;
+        z-index: 1;
+    }
+
+    .select-contato {
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        font-size: 14px;
+    }
+
+/* MOBILE ABAIXO :p */
+
+    @media (max-width: 768px) {
+
+    
+    header {
+        flex-direction: column;
+        padding: 10px 0;
+    }
+
+    header img {
+        position: static;
+        transform: none;
+        margin-bottom: 10px;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+   
+    main img {
+        width: 95%;
+    }
+
+
+    .topo-lancamento iframe {
+        height: 220px;
+    }
+
+    
+    .comparacao {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .carro {
+        width: 90%;
+    }
+
+   
+    .container-contato {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .imagem-contato img {
+        width: 80%;
+    }
+
+    .form-contato {
+        width: 90%;
+    }
+
+    
+    footer {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+    .logo-footer {
+        margin-left: 0;
+    }
+
+    .Copyright {
+        position: static;
+        transform: none;
+    }
+}
