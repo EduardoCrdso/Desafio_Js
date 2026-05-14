@@ -383,3 +383,21 @@ main {
         transform: none;
     }
 }
+
+
+/*MENSAGEM DE SUCESSO ABA CONTATO*/
+
+#mensagem-sucesso {
+    display: none;
+    background: #1e5ea7;
+    color: white;
+    padding: 12px;
+    border-radius: 8px;
+    margin-top: 10px;
+    text-align: center;
+    font-weight: bold;
+
+    opacity: 0;
+    transition: 0.4s ease-in-out;
+    scale: 1.02;
+}

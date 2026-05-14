@@ -25,7 +25,9 @@
         <img src="img/xls 2.2 diesel.jpg" alt="Carro">
     </div>
 
-    <form class="form-contato">
+    <form class="form-contato"
+        
+        onsubmit="Enviar(); return false;">
         <h2>Sobre você</h2>
 
         <input type="text" placeholder="Nome" required>
@@ -39,7 +41,17 @@
             <option value="solicitacao">Solicitação</option>
             <input type="text" placeholder="Sua mensagem" required> 
         </select>
+         
+
+         
         <button type="submit">Enviar</button>
+
+        <div
+        id="mensagem-sucesso">
+        Dados enviados com sucesso!
+        </div>
+
+        
     </form>
 
 </main>
@@ -68,6 +80,9 @@
     <img class="logo-footer" src="img/ford-96.png">
 
 </footer>
+
+
+<script src="js/form.js"></script>
 
 </body>
 </html>
