@@ -43,3 +43,16 @@ function proximaImagem() {
 trocarImagem();
 
 setInterval(proximaImagem, 5000);
+
+
+
+function imagemAnterior() {
+    ImagemAtual--;
+    if (ImagemAtual < 0) {
+        ImagemAtual = carouselArr.length - 1;
+    }
+
+    trocarImagem();
+}
+
+
