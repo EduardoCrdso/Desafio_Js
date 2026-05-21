@@ -23,10 +23,24 @@ function trocarImagem() {
 
     let texto = document.getElementById("carousel-text");
 
-    imagem.src = carouselArr[ImagemAtual].imagem;
+    imagem.style.opacity = 0.8;
 
-    texto.innerHTML = carouselArr[ImagemAtual].texto;
+    setTimeout(() => {
+
+        imagem.src = carouselArr[ImagemAtual].imagem;
+
+        texto.innerHTML = carouselArr[ImagemAtual].texto;
+
+    }, 100);
+
+    setTimeout(() => {
+
+        imagem.style.opacity = 1;
+
+    }, 200);
 }
+
+
 
 function proximaImagem() {
 
@@ -42,7 +56,7 @@ function proximaImagem() {
 
 trocarImagem();
 
-setInterval(proximaImagem, 5000);
+setInterval(proximaImagem, 4000);
 
 
 
