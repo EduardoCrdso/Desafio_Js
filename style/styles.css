@@ -533,3 +533,56 @@ table {
     opacity: 1;
     transition: transform 0.6s ease-in-out, opacity 0.6s ease-in-out;
  }
+
+
+
+ .texto-lgpd{
+    font-size: 13px;
+    color: #555;
+    line-height: 1.25;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    opacity: 0.8;
+}
+
+.texto-lgpd a{
+    color: #0066cc;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.texto-lgpd a:hover{
+    text-decoration: underline;
+}
+
+.check-lgpd{
+    margin-right: 6px;
+    cursor: pointer;
+}
+
+.form-contato label{
+    font-size: 13px;
+    color: #333;
+}
+
+#enviar{
+    margin-top: 5px;
+}
+
+.form-contato div{
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.form-contato input[type="checkbox"]{
+    margin: 0;
+    width: 18px;
+    height: 18px;
+}
+
+.form-contato 
+    label {
+        margin: 0;
+        line-height: 1;
+    }

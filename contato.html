@@ -26,8 +26,8 @@
     </div>
 
     <form class="form-contato"
-        
         onsubmit="Enviar(); return false;">
+
         <h2>Sobre você</h2>
 
         <input type="text" placeholder="Nome" required>
@@ -39,12 +39,37 @@
             <option value="elogio">Elogio</option>
             <option value="reclamacao">Reclamação</option>
             <option value="solicitacao">Solicitação</option>
-            <input type="text" placeholder="Sua mensagem" required> 
         </select>
-         
+        <input type="text" placeholder="Sua mensagem" required> 
 
-         
-        <button type="submit">Enviar</button>
+        
+            <p class="texto-lgpd">
+        Os dados serão mantidos em nossa base de dados, só enquanto for desejado por você.
+    A qualquer momento, será possível editar ou remover tais dados.
+    <a href="https://www.ford.com.br/politica-de-privacidade/" target="_blank">
+    Termos e Condições
+    </a>
+    </p>
+    
+
+    <label class="linha-check">
+    <input type="checkbox" id="termos" class="check-lgpd">
+    <span>Sim. Li e concordo com os vossos termos.</span>
+</label>
+
+<br>
+
+<label class="linha-check">
+    <input type="checkbox" class="check-lgpd">
+    <span>Sim. Também quero receber descontos e novidades.</span>
+</label>
+
+
+    <button type="submit" id="enviar" disabled>
+    Enviar
+    </button>
+            
+
 
         <div
         id="mensagem-sucesso">
@@ -81,6 +106,13 @@
 
 </footer>
 
+    <script>
+    const termos = document.getElementById("termos");
+    const enviar = document.getElementById("enviar");
+    termos.addEventListener("change", function () {
+        enviar.disabled = !termos.checked;
+    });
+    </script>
 
 <script src="js/form.js"></script>
 
